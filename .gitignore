@@ -1,0 +1,18 @@
+# Runtime & Database (DO NOT commit local Postgres data, secrets, or logs)
+.paperclip/
+*.db
+*.sqlite
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+.env
+.env.*
+
+# Generated local configs with workspace paths or tokens
+.paperclip-local.json
+
+# OS
+.DS_Store
+Thumbs.db

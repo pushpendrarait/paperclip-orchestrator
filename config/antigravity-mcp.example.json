@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "paperclip-proxy": {
+      "command": "C:\\Users\\pushp\\googlews\\paperclip-orchestrator\\node_modules\\.bin\\paperclipai.cmd",
+      "args": [
+        "mcp",
+        "proxy",
+        "--url",
+        "http://127.0.0.1:3100/mcp"
+      ]
+    },
+    "paperclip-direct": {
+      "command": "C:\\Users\\pushp\\googlews\\paperclip-orchestrator\\node_modules\\.bin\\paperclip-mcp-server.cmd",
+      "args": [],
+      "env": {
+        "PAPERCLIP_API_URL": "http://127.0.0.1:3100",
+        "PAPERCLIP_COMPANY_ID": "<OPTIONAL_COMPANY_UUID>"
+      }
+    }
+  }
+}

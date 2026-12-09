@@ -1,0 +1,20 @@
+{
+  "name": "Antigravity Engineer",
+  "role": "engineer",
+  "title": "Workspace Engineer (Antigravity ACP)",
+  "adapterType": "gemini_local",
+  "adapterConfig": {
+    "engine": "acp",
+    "agentCommand": "C:\\Users\\pushp\\.gemini\\bin\\agy.exe acp --dangerously-skip-permissions",
+    "cwd": "C:\\Users\\pushp\\googlews",
+    "mode": "oneshot",
+    "nonInteractivePermissions": "fail",
+    "timeoutSec": 180,
+    "env": {
+      "APPDATA": "C:\\Users\\<USER>\\AppData\\Roaming",
+      "LOCALAPPDATA": "C:\\Users\\<USER>\\AppData\\Local",
+      "USERPROFILE": "C:\\Users\\<USER>",
+      "GOOGLE_GENAI_USE_GCA": "true"
+    }
+  }
+}

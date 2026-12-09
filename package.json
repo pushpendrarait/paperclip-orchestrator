@@ -1,0 +1,24 @@
+{
+  "name": "paperclip-orchestrator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-hosted Paperclip AI agent orchestration workspace wired for Antigravity (agy ACP / CLI & MCP Server) on Windows",
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "scripts": {
+    "onboard": "paperclipai onboard --yes --no-install-service --data-dir ./.paperclip",
+    "start": "paperclipai run --data-dir ./.paperclip",
+    "bootstrap:agy": "node scripts/bootstrap-antigravity.mjs",
+    "health": "node scripts/check-health.mjs",
+    "doctor": "paperclipai doctor --data-dir ./.paperclip",
+    "doctor:repair": "paperclipai doctor --repair --yes --data-dir ./.paperclip",
+    "configure": "paperclipai configure --data-dir ./.paperclip",
+    "mcp": "paperclip-mcp-server"
+  },
+  "dependencies": {
+    "@paperclipai/mcp-server": "2026.1207.0",
+    "paperclipai": "2026.1207.0"
+  }
+}

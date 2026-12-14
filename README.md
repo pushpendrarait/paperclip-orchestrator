@@ -131,9 +131,25 @@ npm run mcp
 
 ---
 
-## Useful Maintenance Commands
+## Useful Maintenance & Project CLI Commands
+
+Paperclip CLI context (`~/.paperclip/context.json`) points to `http://127.0.0.1:3100` (`companyId: dc667073-68c9-4301-9d66-4eb199f1abb1`).
+
+Registered **Family Tree** project:
+- **Project ID:** `04ae9247-2a22-4b16-973c-b1195d0a50dc` (`urlKey: family-tree`)
+- **Workspace ID:** `fc345b4e-ac20-48e6-b3e4-640b54187999`
+- **Local Path:** `C:\Users\pushp\googlews\familytree-pushp`
+- **Repo URL:** `https://github.com/pushpendrarait/familytree-pushp` (`main`)
 
 ```powershell
+# List projects & inspect Family Tree from Paperclip CLI
+npm run cli -- project list -C dc667073-68c9-4301-9d66-4eb199f1abb1
+npm run cli -- project get 04ae9247-2a22-4b16-973c-b1195d0a50dc
+
+# Update Family Tree metadata / workspace or create a change task for Antigravity Lead
+npm run cli -- project update 04ae9247-2a22-4b16-973c-b1195d0a50dc --description "Updated description"
+npm run cli -- issue create -C dc667073-68c9-4301-9d66-4eb199f1abb1 --project-id 04ae9247-2a22-4b16-973c-b1195d0a50dc --assignee-agent-id eb1e1e2d-0a7a-4425-a518-fa0d49a4749f --title "<change request>" --status todo --priority medium
+
 # Reconfigure bind/mode (e.g. loopback vs LAN/Tailscale authenticated mode)
 npm run configure
 

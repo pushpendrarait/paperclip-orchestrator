@@ -15,7 +15,8 @@
     "doctor": "paperclipai doctor --data-dir ./.paperclip",
     "doctor:repair": "paperclipai doctor --repair --yes --data-dir ./.paperclip",
     "configure": "paperclipai configure --data-dir ./.paperclip",
-    "mcp": "paperclip-mcp-server"
+    "mcp": "paperclip-mcp-server",
+    "cli": "paperclipai"
   },
   "dependencies": {
     "@paperclipai/mcp-server": "2026.1207.0",
